@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ========== Basic Meta ========== -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ========== Primary SEO Meta ========== -->
+    <title>EPatraSeva - Online E-Self Declaration Portal | Generate Residence, Caste, Income & Divergence Certificates</title>
+    <meta name="description" content="EPatraSeva is a fast, secure online portal to generate E-Self Declarations for Residence, Caste, Income, and Divergence Certificates. Digital, instant, and hassle-free.">
+    <meta name="keywords" content="EPatraSeva, e patra seva, online certificate, residence certificate, caste certificate, income certificate, divergence certificate, e-self declaration, digital certificate, epatraseva.online">
+    <meta name="author" content="EPatraSeva">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="English">
+    <link rel="canonical" href="https://epatraseva.online/">
+
+    <!-- ========== Favicon ========== -->
+    <link rel="icon" type="image/png" href="epatra.png">
+    <link rel="shortcut icon" type="image/png" href="epatra.png">
+    <link rel="apple-touch-icon" href="epatra.png">
+
+    <!-- ========== Open Graph ========== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://epatraseva.online/">
+    <meta property="og:title" content="EPatraSeva - Online E-Self Declaration Portal">
+    <meta property="og:description" content="Generate E-Self Declarations for Residence, Caste, Income & Divergence Certificates online.">
+    <meta property="og:image" content="https://epatraseva.online/epatraseva.png">
+    <meta property="og:site_name" content="EPatraSeva">
+
+    <!-- ========== Twitter Card ========== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="EPatraSeva - Online E-Self Declaration Portal">
+    <meta name="twitter:description" content="Generate E-Self Declarations for Residence, Caste, Income & Divergence Certificates.">
+    <meta name="twitter:image" content="https://epatraseva.online/epatraseva.png">
+
+    <meta name="theme-color" content="#0b3d91">
+
+    <!-- ========== Structured Data ========== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "EPatraSeva",
+      "alternateName": "E-Patra Seva",
+      "url": "https://epatraseva.online/",
+      "logo": "https://epatraseva.online/epatraseva.png",
+      "description": "EPatraSeva is an online portal for generating E-Self Declarations for Residence, Caste, Income and Divergence certificates.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-0000000000",
+        "contactType": "customer support",
+        "availableLanguage": ["English"]
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "EPatraSeva",
+      "url": "https://epatraseva.online/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://epatraseva.online/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- ========== Google Fonts ========== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ========== Stylesheet ========== -->
+    <style>
+        /* ===== CSS Variables ===== */
+        :root {
+            --primary: #0b3d91;
+            --primary-dark: #082a66;
+            --primary-light: #1a5bc4;
+            --accent: #f59e0b;
+            --accent-dark: #d97706;
+            --success: #10b981;
+            --danger: #ef4444;
+            --bg: #f8fafc;
+            --bg-alt: #f1f5f9;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+            --border-dark: #cbd5e1;
+            --text: #0f172a;
+            --text-muted: #64748b;
+            --text-light: #94a3b8;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 15px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+
+        /* ===== Top Utility Bar ===== */
+        .utility-bar {
+            background: var(--primary-dark);
+            color: #fff;
+            padding: 8px 30px;
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #cbd5e1;
+        }
+
+        .utility-left .dot {
+            width: 6px;
+            height: 6px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .utility-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .utility-right a {
+            color: #fff;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .utility-right a:hover {
+            background: rgba(255,255,255,0.15);
+        }
+
+        .utility-right a.btn-register {
+            background: var(--accent);
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .utility-right a.btn-register:hover {
+            background: var(--accent-dark);
+        }
+
+        /* ===== Main Header ===== */
+        .main-header {
+            background: #fff;
+            padding: 18px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-brand img {
+            height: 55px;
+            width: auto;
+        }
+
+        .brand-text h1 {
+            font-size: 24px;
+            color: var(--primary);
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .brand-text p {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-search {
+            display: flex;
+            align-items: center;
+            background: var(--bg-alt);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 6px 14px;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        .header-search:focus-within {
+            border-color: var(--primary);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(11,61,145,0.1);
+        }
+
+        .header-search input {
+            border: none;
+            background: transparent;
+            outline: none;
+            font-size: 13px;
+            width: 180px;
+            color: var(--text);
+        }
+
+        .header-search svg {
+            width: 16px;
+            height: 16px;
+            color: var(--text-muted);
+        }
+
+        .header-btn {
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* ===== Main Navigation ===== */
+        .main-nav {
+            background: #fff;
+            border-bottom: 2px solid var(--primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            list-style: none;
+            overflow-x: auto;
+        }
+
+        .main-nav ul li a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text);
+            padding: 14px 18px;
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            white-space: nowrap;
+            position: relative;
+            transition: all 0.2s;
+        }
+
+        .main-nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--primary);
+            transition: all 0.3s;
+            transform: translateX(-50%);
+            border-radius: 3px 3px 0 0;
+        }
+
+        .main-nav ul li a:hover {
+            color: var(--primary);
+            background: var(--bg-alt);
+        }
+
+        .main-nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .main-nav ul li a.active {
+            color: var(--primary);
+        }
+
+        .main-nav ul li a.active::after {
+            width: 100%;
+        }
+
+        /* Nav Icons (CSS) */
+        .nav-icon {
+            width: 18px;
+            height: 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nav-icon svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: #fff;
+            padding: 70px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(245,158,11,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .hero h2 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 17px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .hero-btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-btn-primary {
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+
+        .hero-btn-primary:hover {
+            background: var(--accent-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(245,158,11,0.3);
+        }
+
+        .hero-btn-secondary {
+            background: rgba(255,255,255,0.15);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-btn-secondary:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-2px);
+        }
+
+        /* ===== Stats Bar ===== */
+        .stats-bar {
+            max-width: 1100px;
+            margin: -40px auto 0;
+            padding: 0 20px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stats-grid {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 25px;
+            gap: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 10px;
+            border-right: 1px solid var(--border);
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        /* ===== Services Section ===== */
+        .services-section {
+            max-width: 1300px;
+            margin: 80px auto 50px;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(11,61,145,0.08);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .section-header h2 {
+            font-size: 34px;
+            color: var(--text);
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-header p {
+            font-size: 16px;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ===== Service Cards (Paper/Document Style) ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid var(--border);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        /* Paper Document Header */
+        .card-paper {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            padding: 30px 25px 40px;
+            position: relative;
+            color: #fff;
+            overflow: hidden;
+        }
+
+        .card-paper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        }
+
+        .card-paper::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 25px;
+            right: 25px;
+            height: 30px;
+            background: #fff;
+            border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+        }
+
+        .paper-icon {
+            width: 60px;
+            height: 75px;
+            background: #fff;
+            border-radius: 4px;
+            position: relative;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .paper-icon::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 15px;
+            height: 15px;
+            background: linear-gradient(135deg, transparent 50%, rgba(0,0,0,0.1) 50%);
+            border-radius: 0 4px 0 0;
+        }
+
+        .paper-lines {
+            position: absolute;
+            bottom: 15px;
+            left: 10px;
+            right: 10px;
+        }
+
+        .paper-lines span {
+            display: block;
+            height: 2px;
+            background: rgba(11,61,145,0.2);
+            margin-bottom: 4px;
+            border-radius: 1px;
+        }
+
+        .paper-lines span:nth-child(1) { width: 80%; }
+        .paper-lines span:nth-child(2) { width: 60%; }
+        .paper-lines span:nth-child(3) { width: 70%; }
+
+        .card-paper h3 {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .card-paper .card-title {
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        /* Card Body */
+        .card-body {
+            padding: 30px 25px 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .card-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .card-features li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--text);
+            padding: 5px 0;
+        }
+
+        .card-features li::before {
+            content: '';
+            width: 16px;
+            height: 16px;
+            background: var(--success);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+            background-size: 10px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+        }
+
+        .generate-btn {
+            background: var(--primary);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .service-card:hover .generate-btn {
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+
+        .generate-btn svg {
+            width: 14px;
+            height: 14px;
+            transition: transform 0.2s;
+        }
+
+        .service-card:hover .generate-btn svg {
+            transform: translateX(3px);
+        }
+
+        .card-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--success);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .card-status::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        /* ===== Info Sections ===== */
+        .info-section {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 40px;
+            background: #fff;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+        }
+
+        .info-section h2 {
+            color: var(--text);
+            font-size: 26px;
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .info-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 3px;
+        }
+
+        .info-section p {
+            margin-bottom: 12px;
+            color: var(--text-muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .info-section p strong {
+            color: var(--text);
+        }
+
+        /* ===== Features Grid ===== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-item {
+            padding: 25px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--primary);
+            transform: scaleY(0);
+            transition: transform 0.3s;
+            transform-origin: top;
+        }
+
+        .feature-item:hover {
+            background: #fff;
+            box-shadow: var(--shadow-md);
+            transform: translateY(-3px);
+        }
+
+        .feature-item:hover::before {
+            transform: scaleY(1);
+        }
+
+        .feature-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: #fff;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .feature-item h4 {
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .feature-item p {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: var(--primary-dark);
+            color: #cbd5e1;
+            margin-top: 70px;
+        }
+
+        .footer-main {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 50px 20px 30px;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .footer-about p {
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #94a3b8;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .footer-social a:hover {
+            background: var(--accent);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .footer-social svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: #94a3b8;
+            font-size: 13px;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-col ul li a::before {
+            content: '›';
+            color: var(--accent);
+            font-weight: 700;
+            transition: transform 0.2s;
+        }
+
+        .footer-col ul li a:hover {
+            color: #fff;
+        }
+
+        .footer-col ul li a:hover::before {
+            transform: translateX(3px);
+        }
+
+        .footer-bottom {
+            background: #061a38;
+            padding: 18px 20px;
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-bottom strong {
+            color: var(--accent);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 968px) {
+            .footer-main {
+                grid-template-columns: 1fr 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .stat-item:nth-child(2) {
+                border-right: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+            }
+
+            .header-search {
+                width: 100%;
+            }
+
+            .header-search input {
+                width: 100%;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .section-header h2 {
+                font-size: 26px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .info-section {
+                padding: 25px;
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stat-item {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+                padding-bottom: 15px;
+            }
+
+            .stat-item:nth-last-child(-n+2) {
+                border-bottom: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .stat-item {
+                border-bottom: 1px solid var(--border);
+            }
+            .stat-item:last-child {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Top Utility Bar ===== -->
+    <div class="utility-bar">
+        <div class="utility-left">
+            <span class="dot"></span>
+            <span>Portal Active | Secure & Encrypted</span>
+        </div>
+        <div class="utility-right">
+            <a href="help.html">Help</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="btn-register">Register</a>
+        </div>
+    </div>
+
+    <!-- ===== Main Header ===== -->
+    <header class="main-header">
+        <div class="header-brand">
+            <img src="epatraseva.png" alt="EPatraSeva Logo" title="EPatraSeva">
+            <div class="brand-text">
+                <h1>EPatraSeva</h1>
+                <p>E-Self Declaration Portal</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="header-search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" placeholder="Search certificates...">
+            </div>
+            <button class="header-btn btn-primary">Get Started</button>
+        </div>
+    </header>
+
+    <!-- ===== Main Navigation ===== -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul>
+                <li><a href="index.html" class="active">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+                    Home
+                </a></li>
+                <li><a href="rc.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                    Residence Certificate
+                </a></li>
+                <li><a href="cc.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                    Caste Certificate
+                </a></li>
+                <li><a href="dc.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                    Divergence Certificate
+                </a></li>
+                <li><a href="ic.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></span>
+                    Income Certificate
+                </a></li>
+                <li><a href="other.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg></span>
+                    Other Certificates
+                </a></li>
+                <li><a href="status.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                    Track Status
+                </a></li>
+                <li><a href="contact.html">
+                    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></span>
+                    Contact
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span>Trusted E-Self Declaration Platform</span>
+            </div>
+            <h2>Generate E-Self Declarations <span>Instantly Online</span></h2>
+            <p>EPatraSeva is your trusted digital platform to generate E-Self Declarations for essential certificates. Fast, secure, and completely digital — available anytime, anywhere.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="hero-btn hero-btn-primary">
+                    Generate Declaration
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a href="status.html" class="hero-btn hero-btn-secondary">
+                    Track Application
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Stats Bar ===== -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">4+</div>
+                <div class="stat-label">Certificate Types</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Portal Access</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Digital Process</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">Fast</div>
+                <div class="stat-label">Instant Delivery</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Services Section ===== -->
+    <main id="services">
+        <section class="services-section">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2>Generate Your E-Self Declaration</h2>
+                <p>Choose from our range of certificate services and generate your E-Self Declaration in minutes.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- Residence Certificate -->
+                <a href="rc.html" class="service-card">
+                    <div class="card-paper">
+                        <div class="paper-icon">
+                            R
+                            <div class="paper-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <h3>E-SELF DECLARATION</h3>
+                        <div class="card-title">For Residence Certificate</div>
+                    </div>
+                    <div class="card-body">
+                        <p>Generate your E-Self Declaration for the Residence Certificate quickly and securely with our streamlined digital process.</p>
+                        <ul class="card-features">
+                            <li>Instant digital generation</li>
+                            <li>Secure & encrypted process</li>
+                            <li>Track your status anytime</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="generate-btn">
+                                Generate Now
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                            <span class="card-status">Active</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Caste Certificate -->
+                <a href="cc.html" class="service-card">
+                    <div class="card-paper">
+                        <div class="paper-icon">
+                            C
+                            <div class="paper-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <h3>E-SELF DECLARATION</h3>
+                        <div class="card-title">For Caste Certificate</div>
+                    </div>
+                    <div class="card-body">
+                        <p>Generate your E-Self Declaration for the Caste Certificate with our secure and verified online declaration system.</p>
+                        <ul class="card-features">
+                            <li>Verified digital process</li>
+                            <li>Quick approval workflow</li>
+                            <li>Download certificate instantly</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="generate-btn">
+                                Generate Now
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                            <span class="card-status">Active</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Divergence Certificate -->
+                <a href="dc.html" class="service-card">
+                    <div class="card-paper">
+                        <div class="paper-icon">
+                            D
+                            <div class="paper-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <h3>E-SELF DECLARATION</h3>
+                        <div class="card-title">For Divergence Certificate</div>
+                    </div>
+                    <div class="card-body">
+                        <p>Generate your E-Self Declaration for the Divergence Certificate through our simple and efficient online platform.</p>
+                        <ul class="card-features">
+                            <li>Simple step-by-step process</li>
+                            <li>Real-time status tracking</li>
+                            <li>Secure data handling</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="generate-btn">
+                                Generate Now
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                            <span class="card-status">Active</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Income Certificate -->
+                <a href="ic.html" class="service-card">
+                    <div class="card-paper">
+                        <div class="paper-icon">
+                            ₹
+                            <div class="paper-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <h3>E-SELF DECLARATION</h3>
+                        <div class="card-title">For Income Certificate</div>
+                    </div>
+                    <div class="card-body">
+                        <p>Generate your E-Self Declaration for the Income Certificate with fast processing and instant digital delivery.</p>
+                        <ul class="card-features">
+                            <li>Fast processing time</li>
+                            <li>Digital certificate delivery</li>
+                            <li>24/7 portal availability</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="generate-btn">
+                                Generate Now
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                            <span class="card-status">Active</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- ===== About Section ===== -->
+        <section class="info-section">
+            <h2>About EPatraSeva</h2>
+            <p><strong>EPatraSeva</strong> is a comprehensive online portal designed to simplify the process of generating essential E-Self Declarations for certificates. Our mission is to make certificate services accessible, transparent, and time-efficient for every user.</p>
+            <p>Through EPatraSeva, users can generate E-Self Declarations for <strong>Residence Certificates</strong>, <strong>Caste Certificates</strong>, <strong>Income Certificates</strong>, and <strong>Divergence Certificates</strong> entirely online. The entire process is digital, secure, and user-friendly — no physical visits required.</p>
+        </section>
+
+        <!-- ===== Features Section ===== -->
+        <section class="info-section">
+            <h2>Why Choose EPatraSeva?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">1</div>
+                    <h4>100% Online Process</h4>
+                    <p>Complete digital process from start to finish. No physical visits required.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">2</div>
+                    <h4>Secure & Encrypted</h4>
+                    <p>Your data is protected with enterprise-grade encryption and security protocols.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">3</div>
+                    <h4>Fast Processing</h4>
+                    <p>Get your E-Self Declarations generated quickly with streamlined workflows.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">4</div>
+                    <h4>Track Application</h4>
+                    <p>Real-time status updates and notifications throughout the process.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">5</div>
+                    <h4>24/7 Availability</h4>
+                    <p>Generate declarations anytime from anywhere with our always-available portal.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">6</div>
+                    <h4>Dedicated Support</h4>
+                    <p>Expert customer support to help you at every step of the process.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <div class="footer-main">
+            <div class="footer-col footer-about">
+                <h4>EPatraSeva</h4>
+                <p>Your trusted digital platform for generating E-Self Declarations. Simplifying certificate services with technology, transparency, and speed.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 11-2 2 2 2 0 012-2z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rc.html">Residence Certificate</a></li>
+                    <li><a href="cc.html">Caste Certificate</a></li>
+                    <li><a href="dc.html">Divergence Certificate</a></li>
+                    <li><a href="ic.html">Income Certificate</a></li>
+                    <li><a href="status.html">Track Status</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="copyright.html">Copyright Policy</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="help.html">Help & FAQ</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="mailto:support@epatraseva.online">support@epatraseva.online</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>EPatraSeva</strong> | epatraseva.online | All Rights Reserved | Last Updated: December 09, 2026</p>
+        </div>
+    </footer>
+
+    <!-- ===== External JS ===== -->
+    <script src="main.js" defer></script>
+
+</body>
+</html>
